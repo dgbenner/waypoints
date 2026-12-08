@@ -7462,5 +7462,31 @@
     "source": "screenshot",
     "status": "want-to-see",
     "addedAt": "2026-11-28"
+  },
+  {
+    "id": "technik-museum-sinsheim",
+    "name": "Technik Museum Sinsheim",
+    "macroRegion": "eu",
+    "region": "Baden-Württemberg",
+    "subregion": "Sinsheim",
+    "country": "Germany",
+    "lat": 49.238832,
+    "lng": 8.8972996,
+    "approx": false,
+    "category": "modern",
+    "themes": [
+      "industrial",
+      "monument"
+    ],
+    "prominence": "signature",
+    "blurb": "Technology museum famous for displaying a Concorde and Tupolev Tu-144 mounted on its roof, open for boarding tours.",
+    "timeGated": true,
+    "hours": "",
+    "officialUrl": "",
+    "link": "",
+    "images": [],
+    "source": "manual",
+    "status": "want-to-see",
+    "addedAt": "2026-12-08"
   }
 ]
