@@ -7488,5 +7488,32 @@
     "source": "manual",
     "status": "want-to-see",
     "addedAt": "2026-12-08"
+  },
+  {
+    "id": "st-paulus-church",
+    "name": "St. Paulus Church",
+    "macroRegion": "eu",
+    "region": "North Rhine-Westphalia",
+    "subregion": "Neuss",
+    "country": "Germany",
+    "lat": 51.1561647,
+    "lng": 6.6992394,
+    "approx": false,
+    "category": "modern",
+    "themes": [
+      "cathedral"
+    ],
+    "prominence": "signature",
+    "blurb": "Mid-20th-century Catholic church in Neuss designed by architect Fritz Schaller, noted for its modernist religious architecture.",
+    "timeGated": false,
+    "hours": "",
+    "officialUrl": "",
+    "link": "",
+    "images": [
+      "st-paulus-church.jpg"
+    ],
+    "source": "screenshot",
+    "status": "want-to-see",
+    "addedAt": "2026-12-13"
   }
 ]
