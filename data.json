@@ -7488,33 +7488,5 @@
     "source": "manual",
     "status": "want-to-see",
     "addedAt": "2026-12-08"
-  },
-  {
-    "id": "umlauftank-2",
-    "name": "Umlauftank 2",
-    "macroRegion": "eu",
-    "region": "Berlin",
-    "subregion": "Tiergarten",
-    "country": "Germany",
-    "lat": 52.5094,
-    "lng": 13.3267,
-    "approx": true,
-    "category": "modern",
-    "themes": [
-      "industrial",
-      "monument"
-    ],
-    "prominence": "signature",
-    "blurb": "Ludwig Leo's striking 1974 pink-and-blue circular water circulation tank, a landmark of Berlin brutalist engineering architecture.",
-    "timeGated": false,
-    "hours": "",
-    "officialUrl": "",
-    "link": "",
-    "images": [
-      "umlauftank-2.jpg"
-    ],
-    "source": "screenshot",
-    "status": "want-to-see",
-    "addedAt": "2026-12-13"
   }
 ]
