@@ -7515,5 +7515,33 @@
     "source": "screenshot",
     "status": "want-to-see",
     "addedAt": "2026-12-13"
+  },
+  {
+    "id": "maison-coilliot",
+    "name": "Maison Coilliot",
+    "macroRegion": "eu",
+    "region": "Hauts-de-France",
+    "subregion": "Lille",
+    "country": "France",
+    "lat": 50.6269801,
+    "lng": 3.0601164,
+    "approx": false,
+    "category": "heritage",
+    "themes": [
+      "monument",
+      "art"
+    ],
+    "prominence": "signature",
+    "blurb": "Art Nouveau townhouse designed by Hector Guimard in 1900, with a distinctive lava-glazed ceramic facade.",
+    "timeGated": false,
+    "hours": "",
+    "officialUrl": "",
+    "link": "",
+    "images": [
+      "maison-coilliot.jpg"
+    ],
+    "source": "screenshot",
+    "status": "want-to-see",
+    "addedAt": "2026-12-19"
   }
 ]
