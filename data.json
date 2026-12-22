@@ -7571,5 +7571,33 @@
     "source": "screenshot",
     "status": "want-to-see",
     "addedAt": "2026-12-19"
+  },
+  {
+    "id": "bamburgh-castle-2",
+    "name": "Bamburgh Castle",
+    "macroRegion": "uk",
+    "region": "Northumberland",
+    "subregion": "Bamburgh",
+    "country": "England",
+    "lat": 55.609444,
+    "lng": -1.7112671,
+    "approx": false,
+    "category": "heritage",
+    "themes": [
+      "castle",
+      "coast"
+    ],
+    "prominence": "signature",
+    "blurb": "Imposing coastal castle on a basalt outcrop overlooking the Northumberland shoreline and North Sea.",
+    "timeGated": true,
+    "hours": "",
+    "officialUrl": "",
+    "link": "",
+    "images": [
+      "bamburgh-castle-2.jpg"
+    ],
+    "source": "screenshot",
+    "status": "want-to-see",
+    "addedAt": "2026-12-22"
   }
 ]
